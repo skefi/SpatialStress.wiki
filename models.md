@@ -10,6 +10,8 @@
 - Spatial Grazing
 - Predator-prey
 - Forest Gap
+- qp-model
+
 
 ### Control/null model? 
 
