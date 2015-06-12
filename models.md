@@ -34,6 +34,7 @@
 
 ## Writing 
 
+- [ ] initialise project on Overleaf.com (Vishu) 
 - [ ] Introduction (Sonia, Vishu) (due Friday 19.06.2015) 
 - [ ] Methods (Sonia, Vishu) (due Friday 26.06.2015) 
 
