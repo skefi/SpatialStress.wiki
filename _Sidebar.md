@@ -1,2 +1,8 @@
 1. [[Home | Home]]
+2. [[Models models ]]
+  1. [[Mussel bed| musselbed]]
+  2. [[Spatial grazing| spatialgrazing ]]
+  3. [[Predator-prey | predprey ]]
+  4. [[Forest gap | forestgap ]]
+3. [[Indicators| indicators]]
 2. [[References| references ]]
