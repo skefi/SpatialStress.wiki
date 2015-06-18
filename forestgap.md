@@ -2,7 +2,7 @@
 
 ## Description
 
-This model can use either an explicit height for trees, in which case states can be anywhere in a range [Smin..Smax] (Solé et al., 1995), or use only two states, vegetated (gap) and empty (non-gap) (Kubo et al., 1996). Here we focus on the version that uses only two states: gap (+) and non-gap (0). Without spatial spreading of disturbance (all cells are independent), a cell follows the following rules, using the _birth_ b and _death_ d probabilities.
+This model can use either an explicit height for trees, in which case states can be anywhere in a range [Smin..Smax] \(Solé et al., 1995), or use only two states, vegetated (gap) and empty (non-gap) (Kubo et al., 1996). Here we focus on the version that uses only two states: gap (+) and non-gap (0). Without spatial spreading of disturbance (all cells are independent), a cell follows the following rules, using the _birth_ b and _death_ d probabilities.
 
 ```
        b
