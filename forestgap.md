@@ -30,7 +30,7 @@ The state transition probabilities thus become:
     ------>   
 (0)         (+)
     <------   
-       d
+    d + ẟp₀
 ```
 
 ## References
