@@ -21,12 +21,12 @@ In their simulations, the authors (Kubo et al. 1996) use a 100x100 torus-type la
 
 The authors consider two cases: one in which the recovery of trees is proportional to the global density of vegetated sites, and one where the recovery is proportional to the local density of vegetation. We use only the first case as it the only one producing bistability.
 
-The birth rate b is replaced with ⍺ \rho+ where \rho+ represents the global density of non-gap sites and ⍺ is a positive constant. This can produce alternative stable states over a range of ẟ values within 0.15-0.2 (⍺ is fixed to 0.20 and d to 0.01).
+The birth rate b is replaced with ⍺⍴+ where ⍴+ represents the global density of non-gap sites and ⍺ is a positive constant. This can produce alternative stable states over a range of ẟ values within 0.15-0.2 (⍺ is fixed to 0.20 and d to 0.01).
 
 The state transition probabilities thus become:
 
 ```
-  ⍺ \rho+
+      ⍺⍴+
     ------>   
 (0)         (+)
     <------   
