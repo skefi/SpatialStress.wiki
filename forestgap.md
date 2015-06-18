@@ -1,6 +1,23 @@
 # Forest Gap Model
 
+## Description
 
+This model can use either an explicit height for trees, in which case states can be anywhere in a range [Smin..Smax] (Solé et al., 1995), or use only two states, vegetated (gap) and empty (non-gap) (Kubo et al., 1996). Here we focus on the version that uses only two states: gap (+) and non-gap (0). Without spatial spreading of disturbance (all cells are independent), a cell follows the following rules, using the _birth_ b and _death_ d probabilities.
+
+```
+       b
+    ------>   
+(0)         (+)
+    <------   
+       d
+```
+where b and d are fixed transition probabilities.
+
+However, gap expansion occurs in nature as trees having empty (non-vegetated) surroundings are more likely to fall due to disturbance (e.g. wind blows). Let p(0) be the proportion of neighbouring sites that are gaps. We can implement this expansion effect by modifying the death rate into d + \delta p(0), where \delta represents the maximal added death rate due to gap expansion (i.e. the spatial component intensity).
+
+In their simulations, the authors (Kubo et al. 1996) use a 100x100 torus-type lattice (with random initial covers?).
+
+## Parametrization
 
 ## References
 
