@@ -13,11 +13,15 @@ This model can use either an explicit height for trees, in which case states can
 ```
 where b and d are fixed transition probabilities.
 
-However, gap expansion occurs in nature as trees having empty (non-vegetated) surroundings are more likely to fall due to disturbance (e.g. wind blows). Let p(0) be the proportion of neighbouring sites that are gaps. We can implement this expansion effect by modifying the death rate into d + \delta p(0), where \delta represents the maximal added death rate due to gap expansion (i.e. the spatial component intensity).
+However, gap expansion occurs in nature as trees having empty (non-vegetated) surroundings are more likely to fall due to disturbance (e.g. wind blows). Let p(0) be the proportion of neighbouring sites that are gaps. We can implement this expansion effect by modifying the death rate into d + \delta p(0). Since 0 <= p(0) <= 1, \delta represents the maximal added death rate due to gap expansion (i.e. the spatial component intensity).
 
 In their simulations, the authors (Kubo et al. 1996) use a 100x100 torus-type lattice (with random initial covers?).
 
 ## Parametrization
+
+The authors consider two cases: one in which the recovery of trees is proportional to the global density of vegetated sites, and one where the recovery is proportional to the local density of vegetation. We use only the first case as it the only one producing bistability.
+
+The birth rate b is replaced with \alpha \rho+ where \rho+ represents the global density of non-gap sites and \alpha is a positive constant. This can produce alternative stable states over a range of \delta values within 0.15-0.2 (\alpha is fixed to 0.20 and d to 0.01).
 
 ## References
 
