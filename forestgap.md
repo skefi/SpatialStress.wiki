@@ -33,6 +33,8 @@ The state transition probabilities thus become:
     d + ẟp₀
 ```
 
+![Behavior as implemented (compare with Kubo 1996, fig 3.b)](http://i.imgur.com/ujJ0ROK.png)
+
 ## References
 
 Kizaki, S. and Katori, M. (1999) Analysis of canopy-gap structures of forests by Ising–Gibbs states – Equilibrium and scaling property of real forests. J. Phys. Soc. Jpn 68, 2553–2560
