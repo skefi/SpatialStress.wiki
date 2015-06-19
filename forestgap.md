@@ -33,6 +33,8 @@ The state transition probabilities thus become:
     d + ẟp₀
 ```
 
+## Example result
+
 ![Behavior as implemented (compare with Kubo 1996, fig 3.b)](http://i.imgur.com/ujJ0ROK.png)
 
 ## References
